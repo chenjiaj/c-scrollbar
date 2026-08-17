@@ -1,12 +1,17 @@
-import { App } from 'vue';
-import { CComponent } from './component.d';
+import { App, DefineComponent } from 'vue';
 
 export interface ScrollbarProps {
   width?: string;
 
   height?: string;
 
+  maxHeight?: string;
+
+  maxWidth?: string;
+
   trigger?: string;
+
+  noresize?: boolean;
 
   direction?: string;
 
@@ -19,8 +24,6 @@ export interface ScrollbarProps {
   hThumbStyle?: Record<string, any>;
 }
 
-export declare class CScrollbar extends CComponent {
-  $props: ScrollbarProps;
-}
+export declare const CScrollbar: DefineComponent<ScrollbarProps, {}, any>;
 
-export function install(app: App): void;
+export declare function install(app: App): void;

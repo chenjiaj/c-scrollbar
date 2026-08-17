@@ -1,7 +1,10 @@
-import { CScrollbar } from './scrollbar.d';
+import { CScrollbar, ScrollbarProps, install } from './scrollbar.d';
 
-export * from './scrollbar.d';
+export { CScrollbar, ScrollbarProps, install };
 
-export * as CScrollbar from './scrollbar.d';
+declare const plugin: {
+  install: typeof install;
+  CScrollbar: typeof CScrollbar;
+};
 
-export default CScrollbar;
+export default plugin;
